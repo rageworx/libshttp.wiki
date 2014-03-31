@@ -21,7 +21,7 @@
 * In case of use this built library ( libshttp.a ) in Code::Blocks or gcc-make, just set path to compile & archived directory or copy libshttp.a file into your importing directory.
 * Set include path to libSHTTP's "src" directory or copy all header files to your source code position.
 * And decice a link to shttp ( -Lshttp ). Code::Blocks and gcc-make automatically find name "libshttp.a" in your decided directories.
-* If you need examples, see here: Examples.
+* If you need examples, see here: [Examples](Examples).
 
 ## 64bit availed ?
 * Sure, you could compile and use it in 64bit OS.
