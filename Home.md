@@ -9,10 +9,19 @@
 * Just open cbp file in Code::Blocks, and build it. That's done.
 * Especially, some people are really hard to use M-sys or console based make by security reason (inc. my case). So I am strongly recommend this project file to manage sources.
 
-## How to use ?
+## How to build ?
 * Open libSHTTP.cbp file with Code::Blocks.
 * Select target Debug or Release.
 * Whatever you choose, it will builds libshttp.a in target directories.
 * Each target directory is :
   - Debug: ./bin/Debug
   - Relase: ./bin/Release
+
+## How to use ?
+* In case of use this built library ( libshttp.a ) in Code::Blocks or gcc-make, just set path to compile & archived directory or copy libshttp.a file into your importing directory.
+* Set include path to libSHTTP's "src" directory or copy all header files to your source code position.
+* And decice a link to shttp ( -Lshttp ). Code::Blocks and gcc-make automatically find name "libshttp.a" in your decided directories.
+
+## 64bit availed ?
+* Sure, you could compile and use it in 64bit OS.
+* There's no dependency in 64bit OS/Platforms if socket already ported in your system.
