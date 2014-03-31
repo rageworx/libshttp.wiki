@@ -1,10 +1,7 @@
 # Example : GET a file from HTTP server.
-`
-#include "shttp.h"
-int main( int argc, char** argv)
-{
+```
     SimpleHTTP http;
-    char       url[] = "http://www.google.co.kr/images/srpr/logo11w.png";
+    char       url[] = "http://www.google.com/images/srpr/logo11w.png";
 
     printf("Requesting for %s ... ", url );
 
@@ -13,6 +10,4 @@ int main( int argc, char** argv)
     {
         printf("[ok.]\n");
     }
-}
-
-`
+```
