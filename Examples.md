@@ -1,4 +1,4 @@
-# Example : GET a file from HTTP server.
+### GET a file from HTTP server.
 ```
     SimpleHTTP http;
     char       url[] = "http://www.google.com/images/srpr/logo11w.png";
