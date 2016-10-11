@@ -66,3 +66,9 @@
         }
     }
 ```
+
+### Clear Cookie.
+```
+    // some work continued ...
+    http.resetcookie();
+```
