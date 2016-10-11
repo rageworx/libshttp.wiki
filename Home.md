@@ -26,3 +26,7 @@
 ## 64bit availed ?
 * Sure, you could compile and use it in 64bit OS.
 * There's no dependency in 64bit OS/Platforms if socket already ported in your system.
+
+## Bugs
+* Cookie may not automatically removed when its time life ran out.
+* Duplicated cookie still not handled.
